@@ -4,7 +4,7 @@
 arch-linux
 ~~~
 # Install llvm (version 15.0)
-git clone
+git clone https://github.com/shubhamDP-arch/toy-lang-llvm.git
 make
 ./main
 # This should bring up a simple REPL.
